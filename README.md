@@ -21,3 +21,4 @@ Calcular las propiedades geométricas de distintas figuras a partir de un concep
 
 Herencia · Clases abstractas · Sobrescritura de métodos · Polimorfismo · Constructores y `super` · Encapsulamiento · Validación de datos
 
+![U3 ejercicio29](U3%20ejercicio29.png)
